@@ -6,6 +6,8 @@
 
 **Dates:** 25–26 February 2027 · **Places:** 20–30 · **Bring your own laptop** (see [Preparation](#preparation))
 
+![assets/intro-to-QuPath-hero-2000x1250.jpg](assets/intro-to-QuPath-hero-2000x1250.jpg)
+
 ## Overview
 
 A two-day, hands-on workshop on analysing spatial biology data. **Day 1** uses [QuPath](https://qupath.github.io/) to explore, segment and classify cells interactively. **Day 2** rebuilds the same analysis in **Python**, then goes further with transcripts, segmentation quality control and spatial statistics.
