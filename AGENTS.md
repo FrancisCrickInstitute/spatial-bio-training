@@ -123,7 +123,7 @@ The workshop environment is `pixi.toml` + `pixi.lock`, locked for linux-64, win-
 - **The repo is published as a GitHub Pages site** (decided 2026-11-18; live the same day), at https://franciscrickinstitute.github.io/spatial-bio-training/, with the README as its home page, like introduction-to-image-analysis. `_config.yml` sets it up:
   - **Theme:** Just the Docs, as a remote theme pinned to `v0.12.0` (`remote_theme: just-the-docs/just-the-docs@v0.12.0`, plugins `jekyll-remote-theme` and `jekyll-include-cache`). It builds with GitHub's standard "Deploy from a branch", with no Actions workflow. Update the pin deliberately.
   - **Navigation:** titles and order come from `defaults:` in `_config.yml` (README = "Home", installation page = "Installation"), not from front matter, because GitHub shows front matter as a table at the top of a file. Add new pages (e.g. `Pages/Day1/...`) to `defaults:` the same way. The notebooks and solutions are external navigation links to GitHub.
-  - **Excluded from the site:** `AGENTS.md`, `CLAUDE.md`, `Scripts/`, `notebooks/`, `solutions/`, `assets/`, `data/`, `qupath_content/`, the pixi files and `requirements.txt`. If the README starts using images from `assets/`, take `assets/` out of the exclude list.
+  - **Excluded from the site:** `AGENTS.md`, `CLAUDE.md`, `Scripts/`, `notebooks/`, `solutions/`, `data/`, `qupath_content/`, the pixi files and `requirements.txt`. `assets/` is published, because the README's header image is in it (taken off the exclude list on 2026-12-22), so keep only images meant for the site there.
   - **Rules for Markdown that appears on the site** (README and `Pages/`):
     - Link notebooks, folders and excluded files with full GitHub URLs (`https://github.com/FrancisCrickInstitute/spatial-bio-training/blob/main/...`). Pages would serve `.ipynb` files raw, and has no folder listings.
     - Relative links between `.md` pages are fine, because GitHub Pages converts them to the rendered pages.
@@ -211,7 +211,7 @@ assets/
 pixi.toml
 ```
 
-`assets/` still holds two CellSurvey output figures. They can be replaced once the workshop data produces its own.
+`assets/` holds the README's header image (`intro-to-QuPath-hero-2000x1250.jpg`). The two old CellSurvey output figures were removed on 2026-12-22.
 
 ### Notebook tools (`Scripts/`, maintainer-only, added 2026-11-16)
 Run them with `pixi run python Scripts/<name>.py` (or the environment's own Python, `.pixi/envs/default/python.exe`). They can be removed from the repo later if they stop being useful.
@@ -442,7 +442,7 @@ Compiled 2026-11-17, when the first full draft of Day 2 was finished. Detail for
 
 **Housekeeping**
 20. Bring the shared plan doc up to date with this file, or retire it and point to this file instead.
-21. Replace the two CellSurvey figures in `assets/` with figures from the workshop data.
+21. **Done (2026-12-22):** the two CellSurvey figures in `assets/` were removed. Optionally, add figures made from the workshop data.
 22. Optionally, add `Pages/Data.md` describing the bundle's contents (and add it to `defaults:` in `_config.yml`).
 
 **Website (GitHub Pages)**

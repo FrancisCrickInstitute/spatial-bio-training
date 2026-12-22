@@ -45,7 +45,6 @@ exclude:
   - Scripts/
   - notebooks/
   - solutions/
-  - assets/
   - data/
   - qupath_content/
   - pixi.toml
