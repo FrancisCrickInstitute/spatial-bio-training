@@ -127,6 +127,7 @@ The workshop environment is `pixi.toml` + `pixi.lock`, locked for linux-64, win-
   - **Rules for Markdown that appears on the site** (README and `Pages/`):
     - Link notebooks, folders and excluded files with full GitHub URLs (`https://github.com/FrancisCrickInstitute/spatial-bio-training/blob/main/...`). Pages would serve `.ipynb` files raw, and has no folder listings.
     - Relative links between `.md` pages are fine, because GitHub Pages converts them to the rendered pages.
+    - Collapsible sections (the session details in the README, added 2026-12-22) need `<details markdown="block">` and a blank line after `<summary>...</summary>`. Without the attribute, the site shows the Markdown inside as plain text; without the blank line, GitHub does.
     - Don't use GitHub-only syntax, such as alert blocks (`> [!NOTE]`), which show as literal text.
     - Jekyll runs every published page through Liquid, **including the text inside code blocks**, so `{{ ... }}` and `{% ... %}` are processed (or vanish) on the site while looking fine on GitHub. Wrap any code that contains them (for example Python with doubled braces in an f-string) in `{% raw %}` ... `{% endraw %}`.
     - Keep maintainer-only content (to-do lists, HPC paths) out of the README; it belongs here.
@@ -408,6 +409,14 @@ Run them with `pixi run python Scripts/<name>.py` (or the environment's own Pyth
      - Pass `nucleus_shapes_cell_id_key=None`: nuclei are matched to cells by overlap.
 5. **Day 1**: port the QuPath exercises to the RCC data and write the `Pages/Day1/` guides (QuPath GUI work, led by the instructors).
    - **Session 4 must end with exporting the classified cells** as `data/day1_cells.geojson` (see the session 7 decision). The instructors also make the reference phenotype file for 10x's cells.
+   - **Source slides reviewed (2026-12-22):** Sara's 78-slide deck, `introQP_20261012.pptx` (gitignored, 80 MB, on the maintainer's machine). How it maps onto the new timetable:
+     - Slides 5–26 (why not to analyse by eye, when is it good enough, planning experiments, choosing software): candidates for the welcome or the quality control talk, because session 1 has only 60 minutes.
+     - Slides 28–42 (what QuPath is, images, histograms, LUTs, pyramids, metadata, projects): session 1.
+     - Slides 43–57 (colour deconvolution, thresholds, filters, objects, pixel classification, cell detection, export): session 2. The original course covered 43–54 in its session 1.
+     - Slides 59–62 (InstanSeg, object classifiers, composite classifiers, export): session 3. Density maps (on slide 62) move to session 4.
+     - Slides 64–68 (Groovy scripting): dropped (see Decisions made).
+     - **No slides exist for** the spatial-biology primer, distances, Delaunay or the GeoJSON export.
+     - The H&E question ("% tissue occupied by nodules in WT vs KO") and the three-image IF project need replacing, because the workshop has one section. The IF question ("What % of leukocytes (CD45+) are PD1+?") still works: the RCC panel has CD45 and PD-1.
    - **Adapt the IF exercise's markers to RCC.** PanCK is sparse and patchy in the workshop crop (common in RCC), so it won't separate tumour from stroma the way it did in the lung image. Choose more suitable markers instead (candidates to check in QuPath: E-Cadherin, Beta-catenin, Vimentin, CD31, alphaSMA).
 
 ## Remaining work
@@ -428,7 +437,7 @@ Compiled 2026-11-17, when the first full draft of Day 2 was finished. Detail for
 
 **Day 1** (maintainer and instructors)
 10. Make the real reference phenotypes in QuPath (10x's cells, classified and exported with each cell's 10x ID as its name), replacing the stand-in from `make_reference_phenotypes.py`.
-11. Port Sara's exercises to the RCC data, using markers other than PanCK, and write the `Pages/Day1/` guides.
+11. Port Sara's exercises to the RCC data, using markers other than PanCK, and write the `Pages/Day1/` guides. Then check them against the Day 1 session details in `README.md`, which were written from the plan before the guides existed.
 12. Make sure Day 1 session 4 ends by exporting the classified cells as `data/day1_cells.geojson` (FeatureCollection, with classifications, covering the session 6 region).
 13. Copy only classifiers and class lists from `qupath_content/` into `qupath/`.
 
