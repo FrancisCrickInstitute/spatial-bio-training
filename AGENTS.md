@@ -96,7 +96,7 @@ The workshop environment is `pixi.toml` + `pixi.lock`, locked for linux-64, win-
 - **Workshop logistics (decided 2026-11-14):** **25–26 February 2027**, for **20–30 participants**, on **their own laptops**. There is no shared compute, so everything must run on a typical CPU-only laptop (Windows, macOS on Apple Silicon or Linux; Intel Macs aren't supported for Day 2):
   - Live segmentation runs on small areas only: a 200 µm tile in session 5 and a 440 µm region in session 6 (`WHOLE_CROP` is an opt-in). Whole-crop analyses (session 7) use 10x's cells and tables from the workshop Zarr. Each notebook saves what the next one needs (`session5_cells.geojson`, `session6_cells.zarr`, `session7_cell_types.csv` in `data/`), and the next one falls back to the workshop data if a file is missing. There are no separate precomputed checkpoints in the download (this replaced the original plan of one Zarr per notebook).
   - Keep memory use modest (aim for 8–16 GB RAM laptops), and avoid loading whole images or all 2.1 million transcripts at once.
-  - The installation page and `pixi run check-full` must be done before the day. Plan time to chase attendees whose check fails.
+  - The installation page and `pixi run check-full` must be done before the day. An **online set-up session on 18 February 2027, 14:00–15:00** is for this (added 2026-12-22), so the environment, the Zenodo download and the installation page must be final before then. Plan time to chase attendees whose check fails.
 - **Transcripts on Day 2 only** (decided 2026-11-14). Day 1 has no transcript import.
 - **Session 5 = "From QuPath to Python"** (decided 2026-11-15). Before the full InstanSeg/Sopa analysis, participants redo a simple Day 1-style analysis in Python on a small tile (about 200 µm):
   - open the **same OME-TIFF and GeoJSON they used in QuPath** (not the Zarr). It is the more transferable skill (their own data will be TIFFs and proprietary formats), and it gives SpatialData a reason to exist when transcripts arrive in session 6;
@@ -131,7 +131,9 @@ The workshop environment is `pixi.toml` + `pixi.lock`, locked for linux-64, win-
     - Jekyll runs every published page through Liquid, **including the text inside code blocks**, so `{{ ... }}` and `{% ... %}` are processed (or vanish) on the site while looking fine on GitHub. Wrap any code that contains them (for example Python with doubled braces in an f-string) in `{% raw %}` ... `{% endraw %}`.
     - Keep maintainer-only content (to-do lists, HPC paths) out of the README; it belongs here.
 
-## Programme (4 sessions/day, 09:30–17:00)
+## Programme (4 sessions/day)
+The timetable, with breaks and talks, is in `README.md` (updated 2026-12-22). Day 1 runs 09:00–17:45, then socialising from 18:00; Day 2 runs 09:00–16:45. Each session is 90 minutes, except session 1, which is 60 (10:00–11:00, after the welcome; start time to be confirmed by the maintainer). A 15-minute talk comes before sessions 2 (quality control), 3 (TBC), 4 (TBC) and 6 (data interpretation and statistical significance).
+
 | Day 1 (QuPath) | Day 2 (Python) |
 |---|---|
 | 1. Images + spatial-biology primer | 5. From QuPath to Python: notebooks, the Day 1 OME-TIFF + GeoJSON via bioio, classic segmentation + simple classifiers |
@@ -437,7 +439,7 @@ Compiled 2026-11-17, when the first full draft of Day 2 was finished. Detail for
 
 **Workshop page and logistics**
 17. Fill in `README.md`: instructors, venue, slides, registration and FAQ. The empty "TBC" sections for instructors, venue, slides and FAQ were removed on 2026-11-19, before the site was shared with colleagues; add each back as a `##` section once there is content, and update the note at the top.
-18. Write the slides (Google Drive), including the spatial-biology primer for Day 1 session 1.
+18. Write the slides (Google Drive), including the spatial-biology primer for Day 1 session 1 and the four 15-minute pre-session talks. Topics for the talks before sessions 3 and 4 are still to be chosen.
 19. Find out where the original liver `.vsi` and lung TIFF images came from, and whether they may be shared (the maintainer is enquiring). This only matters if any of them stay in Day 1.
 
 **Housekeeping**

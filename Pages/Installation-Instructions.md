@@ -2,6 +2,8 @@
 
 Please complete these steps **before the workshop**, on the laptop you will bring. Installation downloads several gigabytes, so use a good internet connection, preferably **not** over a VPN (see [Troubleshooting](#troubleshooting)).
 
+There is an **online set-up session on 18 February 2027, 14:00–15:00**. Please try the steps below before then, so that there is time to sort out any problems.
+
 If you have trouble, contact the organisers (contact details to follow) and send them the full output of `pixi run check-full`.
 
 You will need:

@@ -4,7 +4,7 @@
 
 > **Note:** this workshop is under development. Registration, instructors, venue, slides and the workshop data will be added here as they are finalised.
 
-**Dates:** 25–26 February 2027 · **Places:** 20–30 · **Bring your own laptop** (see [Preparation](#preparation))
+**Dates:** 25–26 February 2027, with online set-up on 18 February · **Places:** 20–30 · **Bring your own laptop** (see [Preparation](#preparation))
 
 ![Microscopy image of cells that changes from left to right: stained cells, then outlined and coloured cells, then lines connecting neighbouring cells](./assets/intro-to-QuPath-hero-2000x1250.jpg)
 
@@ -32,27 +32,46 @@ Registration is by application and is not yet open. The application form asks ab
 
 You will work on your own laptop throughout: Windows, macOS on Apple Silicon (M1 or later) or Linux, with at least 8 GB of memory. You do not need a GPU.
 
-Before the workshop, follow the [installation instructions](Pages/Installation-Instructions.md) to install QuPath and the Python environment, check that everything works, and download the workshop data.
+Before the workshop, follow the [installation instructions](Pages/Installation-Instructions.md) to install QuPath and the Python environment, check that everything works, and download the workshop data. There is an online set-up session on 18 February, 14:00–15:00.
 
 ## Programme
 
-### Day 1: spatial biology in QuPath
+### Before the workshop: Thursday 18 February (online)
 
-| Session | Topic |
+| Time | |
 |---|---|
-| 1 | Digital images and an introduction to spatial biology |
-| 2 | H&E workflow: tissue detection, region classification, cell detection |
-| 3 | Multiplex IF workflow: cell segmentation with InstanSeg, cell classification, phenotypes |
-| 4 | Spatial analysis in QuPath, and exporting results for Day 2 |
+| 14:00–15:00 | Pre-workshop set-up |
 
-### Day 2: spatial omics in Python
+### Day 1: spatial biology in QuPath (Thursday 25 February)
 
-| Session | Topic | Notebook |
+| Time | |
+|---|---|
+| 09:00–09:30 | Registration |
+| 09:30–10:00 | Welcome and introduction |
+| 10:00–11:00 | **Session 1:** Digital images and an introduction to spatial biology |
+| 11:00–11:15 | Coffee break |
+| 11:15–11:30 | Pre-session talk: Quality control |
+| 11:30–13:00 | **Session 2:** H&E workflow: tissue detection, region classification, cell detection |
+| 13:00–14:00 | Lunch |
+| 14:00–14:15 | Pre-session talk: TBC |
+| 14:15–15:45 | **Session 3:** Multiplex IF workflow: cell segmentation with InstanSeg, cell classification, phenotypes |
+| 15:45–16:00 | Coffee break |
+| 16:00–16:15 | Pre-session talk: TBC |
+| 16:15–17:45 | **Session 4:** Spatial analysis in QuPath, and exporting results for Day 2 |
+| 18:00 onwards | Socialising |
+
+### Day 2: spatial omics in Python (Friday 26 February)
+
+| Time | | Notebook |
 |---|---|---|
-| 5 | From QuPath to Python: Jupyter notebooks, opening the Day 1 images, classic segmentation and simple classifiers | [05](https://github.com/FrancisCrickInstitute/spatial-bio-training/blob/main/notebooks/05_from_qupath_to_python.ipynb) |
-| 6 | The SpatialData data model, transcripts, deep-learning cell segmentation and quality control | [06](https://github.com/FrancisCrickInstitute/spatial-bio-training/blob/main/notebooks/06_segmentation_and_qc.ipynb) |
-| 7 | Cell types: clustering and comparison with Day 1 | [07](https://github.com/FrancisCrickInstitute/spatial-bio-training/blob/main/notebooks/07_cell_types.ipynb) |
-| 8 | Spatial statistics and niches, and where to go next | [08](https://github.com/FrancisCrickInstitute/spatial-bio-training/blob/main/notebooks/08_spatial_and_next_steps.ipynb) |
+| 09:00–10:30 | **Session 5:** From QuPath to Python: Jupyter notebooks | [05](https://github.com/FrancisCrickInstitute/spatial-bio-training/blob/main/notebooks/05_from_qupath_to_python.ipynb) |
+| 10:30–10:45 | Coffee break | |
+| 10:45–11:00 | Pre-session talk: Data interpretation and statistical significance | |
+| 11:00–12:30 | **Session 6:** The SpatialData data model, transcripts, deep-learning cell segmentation and quality control | [06](https://github.com/FrancisCrickInstitute/spatial-bio-training/blob/main/notebooks/06_segmentation_and_qc.ipynb) |
+| 12:30–13:30 | Lunch | |
+| 13:30–15:00 | **Session 7:** Cell types: clustering and comparison | [07](https://github.com/FrancisCrickInstitute/spatial-bio-training/blob/main/notebooks/07_cell_types.ipynb) |
+| 15:00–15:15 | Coffee break | |
+| 15:15–16:45 | **Session 8:** Spatial organisation, niches, and where to go next | [08](https://github.com/FrancisCrickInstitute/spatial-bio-training/blob/main/notebooks/08_spatial_and_next_steps.ipynb) |
 
 Completed versions of the notebooks are in [`solutions/`](https://github.com/FrancisCrickInstitute/spatial-bio-training/tree/main/solutions). You'll run the notebooks on your own laptop during the workshop, from the workshop folder you download in [Preparation](#preparation).
 
