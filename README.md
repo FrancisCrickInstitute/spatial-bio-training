@@ -62,7 +62,7 @@ Before the workshop, follow the [installation instructions](Pages/Installation-I
 
 #### What each session covers
 
-Select a session to see more.
+Day 1 starts from the basics: you don't need any experience of QuPath or image analysis. Select a session to see more.
 
 <details markdown="block">
 <summary><b>Session 1: Digital images and an introduction to spatial biology</b></summary>
@@ -71,8 +71,8 @@ What spatial biology methods measure, and how to find your way around the images
 
 - What multiplex immunofluorescence (IF), H&E and in situ transcript data each tell you, and what they can't
 - The basics of digital images: pixels, channels, histograms, metadata and image pyramids
-- Creating a QuPath project with the workshop images
-- Exploring the kidney cancer section: channels, display settings and annotations
+- Finding your way around QuPath, creating a project and importing the workshop images
+- Exploring the kidney cancer section: choosing channels and adjusting how they are displayed
 
 </details>
 
@@ -82,9 +82,9 @@ What spatial biology methods measure, and how to find your way around the images
 Going from a stained tissue section to regions and cells you can count.
 
 - Separating the haematoxylin and eosin stains (colour deconvolution)
-- Detecting tissue with a threshold
+- Marking areas of tissue, by hand with the annotation tools and automatically with a threshold
 - Training a machine-learning pixel classifier to label regions of the tissue
-- Detecting cells, and measuring them within each region
+- Detecting cells, measuring them within each region, and exporting the measurements
 - Comparing your regions with a set of pathology annotations
 
 </details>
@@ -95,7 +95,7 @@ Going from a stained tissue section to regions and cells you can count.
 Finding cells in a 35-channel image and working out what they are.
 
 - Segmenting nuclei and cells with InstanSeg, a deep-learning model
-- Measuring the intensity of each marker in each cell
+- Measuring the intensity of each marker in each cell, and adding further measurements to help tell cells apart
 - Classifying cells with thresholds, and by training a machine-learning classifier
 - Combining markers into phenotypes, such as CD8+ T cells and macrophages
 

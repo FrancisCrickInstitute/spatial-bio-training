@@ -417,6 +417,7 @@ Run them with `pixi run python Scripts/<name>.py` (or the environment's own Pyth
      - Slides 64–68 (Groovy scripting): dropped (see Decisions made).
      - **No slides exist for** the spatial-biology primer, distances, Delaunay or the GeoJSON export.
      - The H&E question ("% tissue occupied by nodules in WT vs KO") and the three-image IF project need replacing, because the workshop has one section. The IF question ("What % of leukocytes (CD45+) are PD1+?") still works: the RCC panel has CD45 and PD-1.
+   - **Level (from the fliers for Sara's earlier courses, seen 2026-12-22):** the material comes from two half-day workshops. "Introduction to QuPath" was for complete beginners. "Intermediate QuPath" (object classifiers, multiplex, scripting) expected people to have done the introduction, or to be able to set up a project, segment cells and export data on their own. Day 1 teaches both to beginners in one day, so sessions 1 and 2 must get everyone to that level before session 3. The fliers also cover OMERO, H-DAB stains and positive cell scoring, which aren't in this workshop's programme.
    - **Adapt the IF exercise's markers to RCC.** PanCK is sparse and patchy in the workshop crop (common in RCC), so it won't separate tumour from stroma the way it did in the lung image. Choose more suitable markers instead (candidates to check in QuPath: E-Cadherin, Beta-catenin, Vimentin, CD31, alphaSMA).
 
 ## Remaining work
