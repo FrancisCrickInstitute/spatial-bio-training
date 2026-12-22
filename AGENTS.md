@@ -132,6 +132,13 @@ The workshop environment is `pixi.toml` + `pixi.lock`, locked for linux-64, win-
     - Jekyll runs every published page through Liquid, **including the text inside code blocks**, so `{{ ... }}` and `{% ... %}` are processed (or vanish) on the site while looking fine on GitHub. Wrap any code that contains them (for example Python with doubled braces in an f-string) in `{% raw %}` ... `{% endraw %}`.
     - Keep maintainer-only content (to-do lists, HPC paths) out of the README; it belongs here.
 
+- **Proposed, not yet agreed (2026-12-22): Josh Bull leads session 8, using it to showcase [MuSpAn](https://www.muspan.co.uk/)**, the spatial analysis toolbox Josh develops with Joshua Moore and Helen Byrne (Oxford). The README is unchanged until this is agreed. Researched the same day, from the website, docs and licence; nothing has been installed or run:
+  - **Licence:** not open source. The [Academic Use Licence](https://docs.muspan.co.uk/MuSpAn_Academic_use_licence.pdf) is non-transferable and limited to "internal academic non-commercial research ... for the purposes of education or other scholarly use", not for "commercial businesses". It doesn't mention workshops. Material made with MuSpAn must carry its copyright notice. Don't add MuSpAn, or its credentials, to this repo.
+  - **Access:** each user fills in a form and is emailed a username and password. This isn't automatic. Then `pip install https://docs.muspan.co.uk/code/latest.zip` asks for them. The PyPI package `muspan` is only an installer that does the same.
+  - **Compatibility on paper:** Python 3.10–3.13; the dependency pins listed for v1.2.4 fit our installed versions. Not in our environment: `geojson`, `miniball`, `POT`, `ripser==0.6.14`, `rust-geo-python==0.1.6` and `tables`. The latest version is v1.2.5, which added Cython code, so installing it **may need a C compiler** (the docs mention `fopenmp` errors on macOS). To be checked with Josh.
+  - **Data import:** `ms.io.spatialdata_to_domain()` (SpatialData) and `ms.io.qupath_to_domain()` (QuPath GeoJSON), so it can read both days' files.
+  - **Overlap with notebook 08:** `ms.networks.generate_network` (Delaunay), `adjacency_permutation_test` (neighbourhood enrichment), `ms.spatial_statistics.cross_pair_correlation_function` (co-occurrence) and a niches tutorial. It also has persistent homology (topological data analysis), the weighted PCF and spatial autocorrelation.
+
 ## Programme (4 sessions/day)
 The timetable, with breaks and talks, is in `README.md` (updated 2026-12-22). Day 1 runs 09:00–17:45, then socialising from 18:00; Day 2 runs 09:00–16:45. Each session is 90 minutes, except session 1, which is 60 (10:00–11:00, after the welcome; start time to be confirmed by the maintainer). A 15-minute talk comes before sessions 2 (quality control), 3 (TBC), 4 (TBC) and 6 (data interpretation and statistical significance).
 
@@ -435,6 +442,10 @@ Compiled 2026-11-17, when the first full draft of Day 2 was finished. Detail for
 7. Time all four notebooks on a laptop-class machine (8–16 GB) with memory free, plus session 6's `WHOLE_CROP` mode, which has never been timed.
 8. Run session 8's fallback path (no `session7_cell_types.csv`), and session 7's fallbacks, at least once.
 9. Decide whether the solution notebooks ship with outputs (see Open questions).
+
+**Session 8 and MuSpAn** (see the proposal under Decisions made)
+- Agree with Josh Bull whether they lead session 8, whether participants install MuSpAn or watch a demonstration, and what happens to notebook 08. Then update the README, the installation page and `check_install.py` to match.
+- If participants install it: get confirmation that the licence covers the workshop, including any attendees from industry, and test the install on Windows, macOS and Linux before 18 February.
 
 **Day 1** (maintainer and instructors)
 10. Make the real reference phenotypes in QuPath (10x's cells, classified and exported with each cell's 10x ID as its name), replacing the stand-in from `make_reference_phenotypes.py`.
