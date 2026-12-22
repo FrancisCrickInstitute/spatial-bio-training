@@ -6,7 +6,7 @@
 
 **Dates:** 25–26 February 2027 · **Places:** 20–30 · **Bring your own laptop** (see [Preparation](#preparation))
 
-![assets/intro-to-QuPath-hero-2000x1250.jpg](assets/intro-to-QuPath-hero-2000x1250.jpg)
+![./assets/intro-to-QuPath-hero-2000x1250.jpg](./assets/intro-to-QuPath-hero-2000x1250.jpg)
 
 ## Overview
 
